@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "Aetherial Ink",
+  "description": "A clean popup and floating notes widget for quick, ephemeral thoughts.",
+  "version": "1.0.0",
+  "action": {
+    "default_title": "Aetherial Ink",
+    "default_popup": "popup/popup.html"
+  },
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "commands": {
+    "toggle-notes-widget": {
+      "description": "Toggle the Aetherial Ink notes widget",
+      "suggested_key": {
+        "default": "Ctrl+Shift+I",
+        "mac": "Command+Shift+I"
+      }
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "scripts/contentScript.js"
+      ]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "styles/contentWidget.css"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}
+

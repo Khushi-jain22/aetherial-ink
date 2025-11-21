@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aetherial Ink</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <header>
+        <h1>Aetherial Ink</h1>
+        <p>Capture fleeting thoughts before they fade.</p>
+      </header>
+      <section class="note">
+        <textarea
+          id="popup-note"
+          placeholder="Type a quick note..."
+          aria-label="Popup note field"
+        ></textarea>
+      </section>
+      <footer>
+        <span>Ephemeral by design.</span>
+        <div class="actions">
+          <button id="toggle-widget" type="button">Toggle widget</button>
+          <button id="clear-note" type="button">Clear</button>
+        </div>
+      </footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
+
